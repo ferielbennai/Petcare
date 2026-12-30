@@ -408,3 +408,222 @@ h2 {
     object-position: bottom;
     padding-top: 8px;
 }
+
+.banniere-page {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    margin-top: 16px;
+    background-color: #EEF6E9;
+    border-radius: 30px;
+}
+
+.banniere-page div {
+    flex: 1;
+    min-width: 260px;
+}
+
+.banniere-page p {
+    margin-bottom: 24px;
+}
+
+.banniere-page img {
+    width: 300px;
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+    background-color: #B9DDA0;
+    border-radius: 50%;
+}
+
+.banniere-page~section h2 {
+    text-align: center;
+}
+
+.conditions ol {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 24px 24px 24px 48px;
+    background-color: #F7F2E8;
+    border-radius: 20px;
+}
+
+.conditions li {
+    margin-bottom: 10px;
+}
+
+.formulaire {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 32px;
+    background-color: #F7F2E8;
+    border-radius: 20px;
+}
+
+.formulaire label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.formulaire input,
+.formulaire select,
+.formulaire textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #A9C5A0;
+    border-radius: 10px;
+    background-color: white;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.formulaire button {
+    align-self: center;
+    margin-top: 16px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+#informations .grille {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.grille:has(ul) {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.carte ul {
+    margin: 0;
+    max-width: none;
+}
+
+table {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #A9C5A0;
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background-color: #527B61;
+    color: white;
+}
+
+audio {
+    display: block;
+    margin: 8px auto;
+    max-width: 100%;
+}
+
+@media (max-width: 768px) {
+
+    #informations .grille,
+    .grille:has(ul) {
+        grid-template-columns: 1fr;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.adoption section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.adoption .banniere-page {
+    padding: 48px;
+}
+
+.adoption h2::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 5px;
+    margin: 8px auto 0;
+    background-color: #E9A66B;
+    border-radius: 5px;
+}
+
+.adoption #adoption .carte p {
+    margin-bottom: 4px;
+}
+
+.adoption .formulaire {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    align-items: center;
+    gap: 16px;
+    max-width: 750px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.adoption .formulaire label {
+    margin-top: 0;
+}
+
+.adoption .formulaire button {
+    grid-column: 1 / 3;
+    justify-self: center;
+    padding: 14px 48px;
+}
+
+.adoption #informations .carte {
+    text-align: center;
+    border-top: 6px solid #A9C5A0;
+}
+
+.icone {
+    font-size: 36px;
+}
+
+.adoption li {
+    margin-bottom: 6px;
+}
+
+.adoption table {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.adoption tr:nth-child(odd) td {
+    background-color: #EEF6E9;
+}
+
+@media (max-width: 768px) {
+    .adoption .banniere-page {
+        padding: 24px;
+    }
+
+    .adoption .formulaire {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .adoption .formulaire button {
+        grid-column: 1;
+    }
+}

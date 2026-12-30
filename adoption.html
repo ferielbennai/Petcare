@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetCare - Adoption</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="adoption">
+
+    <header>
+        <a href="index.html" class="logo">PetCare</a>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="adoption.html">Adoption</a>
+            <a href="consultation.html">Consultation</a>
+        </nav>
+        <a href="consultation.html" class="bouton">Rendez-vous</a>
+    </header>
+
+    <main>
+        <section class="banniere-page">
+            <div>
+                <h1>Adoptez un compagnon</h1>
+                <p>Découvrez nos animaux et apprenez à en prendre soin.</p>
+                <a href="#adoption" class="bouton fonce">Voir les animaux</a>
+                <a href="#informations" class="bouton">Nos conseils</a>
+            </div>
+            <img src="image6.jpg" alt="Un chien à adopter">
+        </section>
+
+        <section id="adoption">
+            <h2>Nos animaux à adopter</h2>
+            <div class="grille">
+                <article class="carte vert">
+                    <img src="kally.jpg" alt="Kally, une chienne">
+                    <h3>Kally</h3>
+                    <p><strong>Âge :</strong> 2 ans</p>
+                    <p><strong>Race :</strong> Golden retriever</p>
+                    <p>Joyeuse et affectueuse, elle adore les promenades.</p>
+                </article>
+                <article class="carte orange">
+                    <img src="milo.jpg" alt="Milo, un chat">
+                    <h3>Milo</h3>
+                    <p><strong>Âge :</strong> 1 an</p>
+                    <p><strong>Race :</strong> Siamois</p>
+                    <p>Calme et curieux, il aime les endroits tranquilles.</p>
+                </article>
+                <article class="carte jaune">
+                    <img src="Cookie.jpg" alt="Cookie, un chiot">
+                    <h3>Cookie</h3>
+                    <p><strong>Âge :</strong> 4 mois</p>
+                    <p><strong>Race :</strong> Yorkshire</p>
+                    <p>Petit et joueur, il a besoin d'apprendre.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="conditions">
+            <h2>Conditions d'adoption</h2>
+            <ol>
+                <li>Avoir au moins 18 ans.</li>
+                <li>Présenter une pièce d'identité.</li>
+                <li>Disposer d'un logement adapté à l'animal.</li>
+                <li>Avoir du temps pour s'en occuper chaque jour.</li>
+                <li>S'engager à suivre ses vaccinations et ses soins.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Demande d'adoption</h2>
+            <form class="formulaire">
+                <label for="nom">Nom et prénom</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">Adresse email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telephone">Téléphone</label>
+                <input type="tel" id="telephone" name="telephone" required>
+
+                <label for="animal">Animal souhaité</label>
+                <select id="animal" name="animal">
+                    <option>Kally</option>
+                    <option>Milo</option>
+                    <option>Cookie</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+
+                <button type="submit" class="bouton">Envoyer</button>
+            </form>
+        </section>
+
+        <section id="informations">
+            <h2>Conseils pour votre animal</h2>
+            <div class="grille">
+                <article class="carte">
+                    <p class="icone">🍖</p>
+                    <h3>Alimentation</h3>
+                    <p>Une nourriture adaptée à son âge et de l'eau fraîche chaque jour.</p>
+                </article>
+                <article class="carte">
+                    <p class="icone">🛁</p>
+                    <h3>Hygiène</h3>
+                    <p>Brosser son pelage et nettoyer sa gamelle régulièrement.</p>
+                </article>
+                <article class="carte">
+                    <p class="icone">💉</p>
+                    <h3>Vaccination</h3>
+                    <p>Suivre le calendrier conseillé par le vétérinaire.</p>
+                </article>
+                <article class="carte">
+                    <p class="icone">🎓</p>
+                    <h3>Éducation</h3>
+                    <p>Être patient et récompenser les bons comportements.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Aliments</h2>
+            <div class="grille">
+                <article class="carte vert">
+                    <h3>✅ Autorisés</h3>
+                    <ul>
+                        <li>Croquettes adaptées à l'espèce</li>
+                        <li>Pâtée adaptée à l'espèce</li>
+                        <li>Eau fraîche</li>
+                    </ul>
+                </article>
+                <article class="carte orange">
+                    <h3>❌ Interdits</h3>
+                    <ul>
+                        <li>Chocolat</li>
+                        <li>Oignon et ail</li>
+                        <li>Raisin</li>
+                        <li>Os cuits</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Les besoins selon l'âge</h2>
+            <table>
+                <tr>
+                    <th>Animal</th>
+                    <th>Âge</th>
+                    <th>Besoin</th>
+                </tr>
+                <tr>
+                    <td>Chien</td>
+                    <td>2 ans</td>
+                    <td>Promenades</td>
+                </tr>
+                <tr>
+                    <td>Chat</td>
+                    <td>1 an</td>
+                    <td>Environnement calme</td>
+                </tr>
+                <tr>
+                    <td>Chiot</td>
+                    <td>4 mois</td>
+                    <td>Éducation</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="centre">
+            <h2>Vidéo éducative</h2>
+            <video controls>
+                <source src="adoption.mp4" type="video/mp4">
+                Votre navigateur ne peut pas lire cette vidéo.
+            </video>
+        </section>
+    </main>
+
+    <footer>
+        <p>Contact : contact@petcare.example</p>
+        <p>Téléphone : +216 00 000 000 (exemple)</p>
+        <p>
+            <a href="https://www.facebook.com">Facebook</a>
+            <a href="https://www.instagram.com">Instagram</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
