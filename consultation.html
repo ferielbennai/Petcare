@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetCare - Consultation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="adoption">
+
+    <header>
+        <a href="index.html" class="logo">PetCare</a>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="adoption.html">Adoption</a>
+            <a href="consultation.html">Consultation</a>
+        </nav>
+        <a href="#rendez-vous" class="bouton">Rendez-vous</a>
+    </header>
+
+    <main>
+        <section class="banniere-page">
+            <div>
+                <h1>Prenez soin de sa santé</h1>
+                <p>Nos services vétérinaires pour vos chiens et vos chats.</p>
+                <a href="#rendez-vous" class="bouton fonce">Prendre rendez-vous</a>
+            </div>
+            <img src="veterinaire.jpg" alt="Une vétérinaire avec un chien">
+        </section>
+
+        <section>
+            <h2>Nos services</h2>
+            <div class="grille">
+                <article class="carte vert">
+                    <h3>Consultation générale</h3>
+                    <p>Un examen complet de votre animal.</p>
+                </article>
+                <article class="carte orange">
+                    <h3>Vaccination</h3>
+                    <p>Pour le protéger contre certaines maladies.</p>
+                </article>
+                <article class="carte jaune">
+                    <h3>Contrôle de santé</h3>
+                    <p>Un bilan régulier pour suivre sa forme.</p>
+                </article>
+                <article class="carte vert">
+                    <h3>Soins et traitements</h3>
+                    <p>Des soins adaptés à ses besoins.</p>
+                </article>
+            </div>
+        </section>
+        <section>
+            <h2>Notre cabinet</h2>
+            <div class="grille">
+                <img src="accueil.jpg" alt="Salle d'accueil" class="photo-cabinet">
+                <img src="consultation.jpg" alt="Salle de consultation" class="photo-cabinet">
+                <img src="soin.jpg" alt="Salle de soins" class="photo-cabinet">
+            </div>
+        </section>
+
+        <section>
+            <h2>Nos tarifs</h2>
+            <table>
+                <tr>
+                    <th>Service</th>
+                    <th>Description</th>
+                    <th>Tarif</th>
+                </tr>
+                <tr>
+                    <td>Consultation</td>
+                    <td>Examen général</td>
+                    <td>30 DT</td>
+                </tr>
+                <tr>
+                    <td>Vaccination</td>
+                    <td>Vaccin pour animal</td>
+                    <td>40 DT</td>
+                </tr>
+                <tr>
+                    <td>Contrôle</td>
+                    <td>Bilan de santé</td>
+                    <td>25 DT</td>
+                </tr>
+            </table>
+            <p class="centre">Tarifs fictifs pour le projet.</p>
+        </section>
+
+        <section class="centre">
+            <h2>Horaires d'ouverture</h2>
+            <p>Du lundi au vendredi : 9h à 18h</p>
+            <p>Samedi : 9h à 13h</p>
+            <p>Dimanche : fermé</p>
+        </section>
+        <section id="rendez-vous">
+            <h2>Prendre rendez-vous</h2>
+            <form class="formulaire">
+                <label for="nom">Nom et prénom</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">Adresse email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telephone">Téléphone</label>
+                <input type="tel" id="telephone" name="telephone" required>
+
+                <label for="type">Type d'animal</label>
+                <select id="type" name="type">
+                    <option>Chien</option>
+                    <option>Chat</option>
+                    <option>Autre</option>
+                </select>
+
+                <label for="animal">Nom de l'animal</label>
+                <input type="text" id="animal" name="animal">
+
+                <label for="service">Service souhaité</label>
+                <select id="service" name="service">
+                    <option>Consultation générale</option>
+                    <option>Vaccination</option>
+                    <option>Contrôle de santé</option>
+                    <option>Soins et traitements</option>
+                </select>
+
+                <label for="date">Date souhaitée</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+
+                <button type="submit" class="bouton">Envoyer</button>
+            </form>
+        </section>
+
+        <section class="centre">
+            <h2>Nous trouver</h2>
+            <p>Tunis, Tunisie</p>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3192.9292027694246!2d10.163876975020372!3d36.84417157223479!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12fd335ec5cbfdbf%3A0x14ca5ae3935d1a78!2sClinique%20V%C3%A9t%C3%A9rinaire%20Menzah%206!5e0!3m2!1sfr!2stn!4v1798597559350!5m2!1sfr!2stn"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+    </main>
+    <footer>
+        <p>Contact : cliniqueveterinaireelmenzah6@gmail.com</p>
+        <p>Téléphone : 71 754 013 / 22 758 698 </p>
+        <p>
+            <a href="https://www.facebook.com/p/Clinique-v%C3%A9t%C3%A9rinaire-El-Menzah-6-61561676378776/">Facebook</a>
+            <a href="https://www.instagram.com/clinique_veterinaire_menzah_6/">Instagram</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
